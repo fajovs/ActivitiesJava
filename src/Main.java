@@ -1,13 +1,10 @@
-import com.javafundamentals.precedence.PrecedenceActivity;
+import com.javafundamentals.typeconversion.TypeConversionActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        PrecedenceActivity precedence = new PrecedenceActivity();
-
-        precedence.exercise1();
-        precedence.exercise2();
-
+        TypeConversionActivity typeConversionActivity = new TypeConversionActivity();
+        typeConversionActivity.exercise1();
 
     }
 }
