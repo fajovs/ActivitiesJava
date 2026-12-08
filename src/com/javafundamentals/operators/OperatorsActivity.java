@@ -13,7 +13,7 @@ public class OperatorsActivity {
         System.out.println( number1 + " * " + number2 + " = " + (number1*number2));
         System.out.println( number1 + " / " + number2 + " = " + (number1/number2));
         System.out.println( number1 + " % " + number2 + " = " + (number1%number2));
-        System.out.println( number3 + " / " + number4 + " = " + (number3%number4));
+        System.out.println( number3 + " % " + number4 + " = " + (number3%number4));
 
         //Integer and Decimal division's difference is integers return whole number as answer while decimal returns decimal values as answer.
 
