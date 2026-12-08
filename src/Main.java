@@ -1,11 +1,12 @@
-import com.javafundamentals.operators.OperatorsActivity;
+import com.javafundamentals.precedence.PrecedenceActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        OperatorsActivity operators = new OperatorsActivity();
+        PrecedenceActivity precedence = new PrecedenceActivity();
 
-        operators.exercise4();
+        precedence.exercise1();
+        precedence.exercise2();
 
 
     }
