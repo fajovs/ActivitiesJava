@@ -1,11 +1,12 @@
-import com.javafundamentals.comments.CommentsActivity;
+import com.javafundamentals.school.SchoolActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        CommentsActivity commentsActivity = new CommentsActivity();
+        SchoolActivity school = new SchoolActivity();
 
-        commentsActivity.exercise1();
-        commentsActivity.studentIntroduction();
+        school.method1();
+
+
     }
 }
