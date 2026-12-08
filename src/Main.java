@@ -1,12 +1,12 @@
-import com.javafundamentals.primitives.PrimitivesActivity;
-
+import com.javafundamentals.operators.OperatorsActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        PrimitivesActivity primitives = new PrimitivesActivity();
-        primitives.exercise1();
-        primitives.exercise2();
+        OperatorsActivity operators = new OperatorsActivity();
+
+        operators.exercise1();
+        operators.exercise2();
 
     }
 }
