@@ -1,10 +1,11 @@
-import com.javafundamentals.typeconversion.TypeConversionActivity;
+import com.javafundamentals.conditionals.ConditionalsActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        TypeConversionActivity typeConversionActivity = new TypeConversionActivity();
-        typeConversionActivity.exercise1();
+        ConditionalsActivity conditionals = new ConditionalsActivity();
+        conditionals.exercise1();
+        conditionals.exercise2("username", "password");
 
     }
 }

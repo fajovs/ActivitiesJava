@@ -19,6 +19,16 @@ public class TypeConversionActivity {
         long widen4 = c;
         System.out.println(String.format("Original: %d, Widen: %d", c, widen4));
 
+        byte narrow1 = (byte) b;
+        System.out.println(String.format("Original: %d, Narrow: %d", b, narrow1));
+        long narrow2 = (long) e;
+        System.out.println(String.format("Original: %f, Narrow: %d", e, narrow2));
+        float narrow3 = (float) f;
+        System.out.println(String.format("Original: %f, Narrow: %f", f, narrow3));
+        int narrow4 = (int) d;
+        System.out.println(String.format("Original: %d, Narrow: %d", d, narrow4));
+
+
         totalPrice(5, 98.99);
 
 
