@@ -85,7 +85,7 @@ public class OperatorsActivity {
         score += 50;// this is the same as score = score + 50
         System.out.println(score);
 
-        score += 20;//this is the same as score = score - 20
+        score -= 20;//this is the same as score = score - 20
         System.out.println(score);
 
         score *= 2;// this is the same as score = score * 2
