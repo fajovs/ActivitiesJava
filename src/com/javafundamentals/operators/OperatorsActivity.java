@@ -41,14 +41,61 @@ public class OperatorsActivity {
 
         double total = keyboardSubTotal + mouseSubTotal + monitorSubTotal;
 
+        double discount = .80; //discount for 20%
+
         //Formatted the decimal places in 2
         System.out.print(String.format("Keyboard: %d pc/s  %.2f PHP per unit = %.2f PHP Subtotal\n", keyboardQuantity, keyboardPrice, keyboardSubTotal));
         System.out.print(String.format("Mouse: %d pc/s  %.2f PHP per unit = %.2f PHP Subtotal\n", mouseQuantity, mousePrice, mouseSubTotal));
         System.out.print(String.format("Monitor: %d pc/s  %.2f PHP per unit = %.2f PHP Subtotal\n", monitorQuantity, monitorPrice, monitorSubTotal));
         System.out.print(String.format("Total: %.2f PHP Total\n", total));
         System.out.print(String.format("Cash : %.2f\n", cash));
-        System.out.print(String.format("Change : %.2f\n", (cash - total)));
+        System.out.print(String.format("Change : %.2f\n", cash - (total*discount)));
 
+    }
+
+    public void exercise3(){
+        int number = 10;
+
+        //I approach this way to show the actual process happened for each operation;
+
+        int sumPrefix = ++number; //number value is incremented before the value is assigned. Output : 11
+        System.out.println(sumPrefix); //Output: 11.
+        System.out.println(number); //Output 11 after sumPrefix
+
+
+        int sumPostfix = number++; //number value is incremented after the value is assigned. Previous Value = 11(Because of the sumPrefix) Output: 11.
+        System.out.println(sumPostfix); //Output: 11.
+        System.out.println(number);//Output 12 after sumPostfix
+
+
+        int difPrefix = --number; //number value is decremented before the value is assigned. Previous Value = 12(after sumPostfix). Output: 11.
+        System.out.println(difPrefix); //Output: 11.
+        System.out.println(number);//Output 11 after difPrefix
+
+
+        int difPostfix = number--; //number value is decremented after the value is assigned. Previous Value = 11(after difPrefix).
+        System.out.println(difPostfix); //Output= 11.
+        System.out.println(number);//Output 10 after difPostfix
+
+    }
+
+    public void exercise4(){
+        int score = 100;
+
+        score += 50;// this is the same as score = score + 50
+        System.out.println(score);
+
+        score += 20;//this is the same as score = score - 20
+        System.out.println(score);
+
+        score *= 2;// this is the same as score = score * 2
+        System.out.println(score);
+
+        score /= 4;// this is the same as score = score / 4
+        System.out.println(score);
+
+        score %= 7;// this is the same as score = score % 7. The output should be the remainder
+        System.out.println(score);
     }
 
 }

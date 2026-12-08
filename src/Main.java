@@ -5,8 +5,8 @@ public class Main {
 
         OperatorsActivity operators = new OperatorsActivity();
 
-        operators.exercise1();
-        operators.exercise2();
+        operators.exercise4();
+
 
     }
 }
