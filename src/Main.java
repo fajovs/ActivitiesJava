@@ -1,12 +1,11 @@
-import com.javafundamentals.school.SchoolActivity;
+import com.javafundamentals.variables.VariablesActivity;
 
 public class Main {
     public static void main(String[] args) {
 
-        SchoolActivity school = new SchoolActivity();
-
-        school.method1();
-
+        VariablesActivity variables = new VariablesActivity();
+        variables.exercise1();
+        variables.exercise2();
 
     }
 }
