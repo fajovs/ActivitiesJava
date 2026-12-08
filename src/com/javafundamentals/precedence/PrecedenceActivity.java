@@ -32,7 +32,7 @@ public class PrecedenceActivity {
         System.out.println(result1);
         int result2 = e-d-c/(b*a); //first is () then / then -
         System.out.println(result2);
-        int result3 = a = 10; // a is assigned with 10 as value then result is assigned with the variable a value which is 10
-        System.out.println(result3 + " "+ a);
+        int result3 = a = b = 10; //b is assigned with 10 as value. variable a is assigned with variables b value then result is assigned with the variable a value which is 10
+        System.out.println(result3 + " "+ a + " " + b);
     }
 }
