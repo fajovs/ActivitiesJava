@@ -1,11 +1,12 @@
-import com.javafundamentals.variables.VariablesActivity;
+import com.javafundamentals.primitives.PrimitivesActivity;
+
 
 public class Main {
     public static void main(String[] args) {
 
-        VariablesActivity variables = new VariablesActivity();
-        variables.exercise1();
-        variables.exercise2();
+        PrimitivesActivity primitives = new PrimitivesActivity();
+        primitives.exercise1();
+        primitives.exercise2();
 
     }
 }
